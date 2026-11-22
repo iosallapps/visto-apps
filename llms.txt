@@ -1,0 +1,30 @@
+# Visto Apps
+
+> Visto Apps is an independent mobile app studio that designs and builds practical iPhone apps for everyday needs. Each app has its own website with details, support, privacy policy and terms.
+
+Site languages: English (https://vistoapps.com/) and Romanian (https://vistoapps.com/ro/).
+
+## Apps
+
+- [JingleMoon: Santa Tracker & Video Call](https://jinglemoon.com/): Follow Santa's sleigh on a 3D globe, chat with Santa, write him a letter and get a video call from him. Category: Lifestyle. App Store: https://apps.apple.com/us/app/jinglemoon-santa-tracker/id6829834796
+- [TopoXY: Coordinate Converter](https://topoxyapp.com/): Convert coordinates between WGS84, Stereo 70, PUWG, UTM and other national grids, offline. Category: Professional. App Store: https://apps.apple.com/us/app/topoxy-coordinate-converter/id6758582908. More for AI assistants: https://topoxyapp.com/llms.txt
+- [Agrondo: Field Area Measure](https://agrondo.com/): Measure field areas on the satellite map and keep records for every parcel. Category: Professional. App Store: https://apps.apple.com/us/app/agrondo-field-area-measure/id6775927132. More for AI assistants: https://agrondo.com/llms.txt
+- [Kipply: Smart Phone Cleaner](https://kipplyapp.com/): Free up space by clearing duplicate, similar and unwanted photos with a swipe. Category: Lifestyle. App Store: https://apps.apple.com/us/app/kipply-smart-phone-cleaner/id6756061280. More for AI assistants: https://kipplyapp.com/llms.txt
+- [Luris: Step & Fitness Tracker](https://lurisapp.com/): Track your steps, walks, runs and rides with GPS, and follow a training plan. Category: Lifestyle. App Store: https://apps.apple.com/us/app/luris-step-fitness-tracker/id6813596103. More for AI assistants: https://lurisapp.com/llms.txt
+- [Pdfino: Compress PDF File Size](https://pdfino.com/): Reduce PDF file size quickly, then scan, sign, merge and fill forms on your iPhone. Category: Productivity. App Store: https://apps.apple.com/us/app/pdfino-compress-pdf-file-size/id6748689545. More for AI assistants: https://pdfino.com/llms.txt
+- [Darc: Dark Mode for Safari](https://darcapp.com/): A comfortable dark mode for every site in Safari, with light themes too. Category: Utilities. App Store: https://apps.apple.com/us/app/darc-dark-mode-for-safari/id6819036330. More for AI assistants: https://darcapp.com/llms.txt
+- [ShelfReady: Product Photos](https://shelfreadyapp.com/): Turn a quick photo into a clean product shot on a white background, in seconds. Category: Productivity. App Store: https://apps.apple.com/us/app/shelfready-product-photos/id6818769240. More for AI assistants: https://shelfreadyapp.com/llms.txt
+- [AppsRank: Ranking Tracker](https://appsrankapp.com/): Follow app rankings on the App Store charts in more than 160 countries, every day. Category: Utilities. App Store: https://apps.apple.com/us/app/appsrank-ranking-tracker/id6762045370. More for AI assistants: https://appsrankapp.com/llms.txt
+- [Serenity: AI Mood Journal](https://serenityjournalapp.com/): Log your mood in one tap, write with thoughtful prompts and see what lifts you. Category: Lifestyle. App Store: https://apps.apple.com/us/app/serenity-ai-mood-journal/id6761684674. More for AI assistants: https://serenityjournalapp.com/llms.txt
+- [Kupfra: Construction Calculator](https://kupfra.com/): Calculators for concrete, tiles, stairs and electrical work, built on real building standards. Category: Professional. App Store: https://apps.apple.com/us/app/kupfra-construction-calculator/id6827716801. More for AI assistants: https://kupfra.com/llms.txt
+
+## Studio pages
+
+- [All apps](https://vistoapps.com/apps.html): every Visto Apps app with links to the App Store and its website
+- [About](https://vistoapps.com/about.html): who we are and how we build apps
+- [Contact](https://vistoapps.com/contact.html): support, feedback and collaboration, by email at iosallapps@gmail.com
+
+## Optional
+
+- [Privacy policy](https://vistoapps.com/privacy.html)
+- [Terms of use](https://vistoapps.com/terms.html)

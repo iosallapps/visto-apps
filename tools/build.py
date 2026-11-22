@@ -249,10 +249,50 @@ def build():
     (ROOT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
         + "".join(urls) + "</urlset>\n")
-    print("built %d pages x 2 languages" % len(PAGES))
+    (ROOT / "llms.txt").write_text(llms_txt(V))
+    print("built %d pages x 2 languages + llms.txt" % len(PAGES))
+
+
+def llms_txt(V):
+    """llms.txt (llmstxt.org): a plain-text map of the studio for AI assistants, from the same data as the pages."""
+    labels = {c["id"]: c["label"]["en"] for c in V["categories"]}
+    lines = [
+        "# Visto Apps",
+        "",
+        "> Visto Apps is an independent mobile app studio that designs and builds practical iPhone apps for everyday needs. "
+        "Each app has its own website with details, support, privacy policy and terms.",
+        "",
+        "Site languages: English (https://vistoapps.com/) and Romanian (https://vistoapps.com/ro/).",
+        "",
+        "## Apps",
+        "",
+    ]
+    for a in V["apps"]:
+        site = a["site"].rstrip("/")
+        more = "" if a["slug"] in NO_LLMS_TXT else ". More for AI assistants: %s/llms.txt" % site
+        lines.append("- [%s: %s](%s): %s Category: %s. App Store: %s%s"
+                     % (a["name"], a["subtitle"]["en"], a["site"], a["text"]["en"], labels.get(a["category"], a["category"]),
+                        a["store"], more))
+    lines += [
+        "",
+        "## Studio pages",
+        "",
+        "- [All apps](%s/apps.html): every Visto Apps app with links to the App Store and its website" % SITE,
+        "- [About](%s/about.html): who we are and how we build apps" % SITE,
+        "- [Contact](%s/contact.html): support, feedback and collaboration, by email at %s" % (SITE, V["email"]),
+        "",
+        "## Optional",
+        "",
+        "- [Privacy policy](%s/privacy.html)" % SITE,
+        "- [Terms of use](%s/terms.html)" % SITE,
+        "",
+    ]
+    return "\n".join(lines)
 
 
 LASTMOD = "2026-11-15"
+# app sites that do not serve /llms.txt yet; remove a slug once its site has one
+NO_LLMS_TXT = {"jinglemoon"}
 
 if __name__ == "__main__":
     build()
