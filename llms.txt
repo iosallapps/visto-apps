@@ -6,7 +6,7 @@ Site languages: English (https://vistoapps.com/) and Romanian (https://vistoapps
 
 ## Apps
 
-- [JingleMoon: Santa Tracker & Video Call](https://jinglemoon.com/): Follow Santa's sleigh on a 3D globe, chat with Santa, write him a letter and get a video call from him. Category: Lifestyle. App Store: https://apps.apple.com/us/app/jinglemoon-santa-tracker/id6829834796
+- [JingleMoon: Santa Tracker & Video Call](https://jinglemoon.com/): Follow Santa's sleigh on a 3D globe, chat with Santa, write him a letter and get a video call from him. Category: Lifestyle. App Store: https://apps.apple.com/us/app/jinglemoon-santa-tracker/id6829834796. More for AI assistants: https://jinglemoon.com/llms.txt
 - [TopoXY: Coordinate Converter](https://topoxyapp.com/): Convert coordinates between WGS84, Stereo 70, PUWG, UTM and other national grids, offline. Category: Professional. App Store: https://apps.apple.com/us/app/topoxy-coordinate-converter/id6758582908. More for AI assistants: https://topoxyapp.com/llms.txt
 - [Agrondo: Field Area Measure](https://agrondo.com/): Measure field areas on the satellite map and keep records for every parcel. Category: Professional. App Store: https://apps.apple.com/us/app/agrondo-field-area-measure/id6775927132. More for AI assistants: https://agrondo.com/llms.txt
 - [Kipply: Smart Phone Cleaner](https://kipplyapp.com/): Free up space by clearing duplicate, similar and unwanted photos with a swipe. Category: Lifestyle. App Store: https://apps.apple.com/us/app/kipply-smart-phone-cleaner/id6756061280. More for AI assistants: https://kipplyapp.com/llms.txt

@@ -292,7 +292,7 @@ def llms_txt(V):
 
 LASTMOD = "2026-11-15"
 # app sites that do not serve /llms.txt yet; remove a slug once its site has one
-NO_LLMS_TXT = {"jinglemoon"}
+NO_LLMS_TXT = set()
 
 if __name__ == "__main__":
     build()
