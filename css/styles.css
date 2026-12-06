@@ -529,7 +529,7 @@ em, .accent {
   .glass, .hero-card, .explore, .site-header.is-scrolled { -webkit-backdrop-filter: none; backdrop-filter: none; }
   .site-header.is-scrolled { background: rgba(8, 17, 43, .88); }
   .panel--apps { background: rgba(40, 60, 150, .35); }
-  .search-bar, .mobile-menu { background: rgba(14, 26, 70, .96); }
+  .search-bar, .mobile-menu { background: rgb(14, 26, 70); }
 }
 
 /* Home: featured Christmas release (JingleMoon) */

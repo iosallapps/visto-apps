@@ -187,7 +187,7 @@ window.VISTO_RO = {
   "home.approach.2.title": "Gândite și rafinate",
   "home.approach.2.text": "Experiențe simple și intuitive,<br>cu atenție la detalii.",
   "home.approach.3.title": "Îmbunătățite constant",
-  "home.approach.3.text": "Ținem aplicațiile la zi și le facem<br>mai bune în timp.",
+  "home.approach.3.text": "Ținem aplicațiile la zi<br>și le facem mai bune în timp.",
 
   "apps.kicker": "Aplicațiile noastre",
   "apps.title": "O colecție de aplicații<br><em>utile</em>, în creștere.",
