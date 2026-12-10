@@ -2,12 +2,12 @@
  "slug": "pdfino",
  "name": "Pdfino",
  "site": "https://pdfino.com",
- "updated": "2026-11-15",
+ "updated": "2026-12-10",
  "platforms": [
   "ios"
  ],
  "src": {
-  "ios": "~/Developer/Pdfino (1.58, build 25 in review; live 1.57)"
+  "ios": "~/Developer/Pdfino origin/main (1.60, build 29, live)"
  },
  "services": [
   "admob",
@@ -89,20 +89,15 @@
    "link": "https://firebase.google.com/support/privacy",
    "en": {
     "data": "A random app instance ID, app version, device model, OS, language and country derived from the IP address, sent when the app fetches its settings.",
-    "why": "Receiving app settings such as which onboarding and purchase screen is shown. It runs only after Firebase has started, that is, under the same consent as analytics."
+    "why": "Fetching app settings we can change without an update, such as which onboarding and purchase screen is shown. Runs at every launch and does not wait for the consent form; it carries no usage statistics, which still wait for your consent."
    },
    "ro": {
     "data": "Un ID aleatoriu al instalării, versiunea aplicației, modelul dispozitivului, sistemul, limba și țara dedusă din adresa IP, trimise când aplicația își preia setările.",
-    "why": "Primirea setărilor aplicației, de exemplu ce ecran de introducere și de achiziție se arată. Rulează doar după pornirea Firebase, adică sub același consimțământ ca statisticile."
+    "why": "Preluarea setărilor aplicației pe care le putem schimba fără actualizare, de exemplu ce ecran de introducere și de achiziție se arată. Rulează la fiecare pornire și nu așteaptă formularul de consimțământ; nu conține statistici de utilizare, care așteaptă în continuare acordul tău."
    },
    "basis": [
-    "consent",
     "legit"
    ],
-   "basis_text": {
-    "en": "EEA, UK and Switzerland: consent, art. 6(1)(a) GDPR. Elsewhere: legitimate interest in running the app and testing its screens, art. 6(1)(f) GDPR.",
-    "ro": "SEE, Regatul Unit și Elveția: consimțământ, art. 6 alin. (1) lit. a GDPR. În rest: interes legitim de a rula aplicația și a-i testa ecranele, art. 6 alin. (1) lit. f GDPR."
-   },
    "ret": {
     "en": "Set by Google (see its policy).",
     "ro": "Stabilită de Google (vezi politica sa)."
@@ -211,7 +206,7 @@
   "en": "in the app, Settings, Privacy: the switch Anonymous Analytics (always shown) and Ad Privacy Settings (shown where the consent form applies).",
   "ro": "în aplicație, Setări, Confidențialitate: comutatorul Analize anonime (mereu afișat) și Setări de confidențialitate pentru reclame (apare acolo unde se aplică formularul)."
  },
- "_consent_src": "Core/Privacy/ConsentManager.swift (Firebase configured only after consent; Crashlytics enabled by the same consent; regional default in Core/Privacy/ConsentRegime.swift), Core/Services/AdMobManager.swift:207-330 (canRequestAds, npa=1 extra, privacy options form), Ads/TCFConsentSignals.swift (purposes 1 + 8 or 9), Views/Settings/SettingsRedesignViews.swift:395-416 + SettingsView.swift:542-563 (labels), Resources/Localizable.xcstrings ro ('Setări de confidențialitate pentru reclame', 'Analize anonime', 'Confidențialitate', 'Setări'); wiki pdfino.md launch order: UMP on splash, ATT on Welcome",
+ "_consent_src": "Core/Privacy/ConsentManager.swift (since 1.60, commit 8a374c6: FirebaseApp.configure() on every launch so Remote Config is fetched without consent; Analytics and Crashlytics collection off in Info.plist and turned on only by consent via applyCollectionGate; regional default in Core/Privacy/ConsentRegime.swift), Core/Services/AdMobManager.swift:207-330 (canRequestAds, npa=1 extra, privacy options form), Ads/TCFConsentSignals.swift (purposes 1 + 8 or 9), Views/Settings/SettingsRedesignViews.swift:395-416 + SettingsView.swift:542-563 (labels), Resources/Localizable.xcstrings ro ('Setări de confidențialitate pentru reclame', 'Analize anonime', 'Confidențialitate', 'Setări'); wiki pdfino.md launch order: UMP on splash, ATT on Welcome",
  "purchases": {
   "subscriptions": true,
   "trial": true,
@@ -223,8 +218,8 @@
  },
  "_purchases_src": "Views/Onboarding/ViewModels/PaywallViewModel.swift + PaywallPlan.swift (weekly com.iosapps.pdfino.premium.weekly.01, monthly via 'Switch to monthly', lifetime card; trial only from the live introductoryOffer freeTrial, 3 days on weekly); Core/Services/SpecialOffer/SpecialOfferPolicy.swift (yearly + lifetime.02 / lifetime.offer, no trial); PremiumKit PremiumManager.swift:69 entitlement PremiumAccess; AdMobManager.swift mayRequestAds (no ads for premium or has24hPremiumTrial); Ads/Views/RewardedVideo* (24h trial)",
  "what": {
-  "en": "Pdfino is a set of PDF tools for iPhone and iPad: it compresses PDFs, images and videos, scans documents, merges, splits and rearranges pages, signs, fills, protects and redacts PDFs, runs text recognition and translation, and converts between PDF and images, Word documents, Markdown, HTML and web pages.",
-  "ro": "Pdfino este un set de instrumente PDF pentru iPhone și iPad: comprimă PDF-uri, imagini și videoclipuri, scanează documente, îmbină, împarte și rearanjează pagini, semnează, completează, protejează și redactează PDF-uri, face recunoaștere de text și traducere și convertește între PDF și imagini, documente Word, Markdown, HTML și pagini web."
+  "en": "Pdfino is a set of PDF tools for iPhone and iPad: it compresses PDFs, images and videos, scans documents, merges, splits and rearranges pages, signs, fills, protects and redacts PDFs, fills official US tax and immigration forms, runs text recognition and translation, and converts between PDF and images, Word documents, Markdown, HTML and web pages.",
+  "ro": "Pdfino este un set de instrumente PDF pentru iPhone și iPad: comprimă PDF-uri, imagini și videoclipuri, scanează documente, îmbină, împarte și rearanjează pagini, semnează, completează, protejează și redactează PDF-uri, completează formulare oficiale americane de taxe și imigrare, face recunoaștere de text și traducere și convertește între PDF și imagini, documente Word, Markdown, HTML și pagini web."
  },
  "disclaimers": [
   {
