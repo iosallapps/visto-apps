@@ -2,7 +2,7 @@
  "slug": "topoxy",
  "name": "TopoXY",
  "site": "https://topoxyapp.com",
- "updated": "2026-11-15",
+ "updated": "2026-12-13",
  "platforms": [
   "ios",
   "android"
@@ -76,14 +76,15 @@
   }
  },
  "_purchases_src": "iOS PaywallViewModel: weekly, monthly (3-day trial), lifetime packages; Android support_paywall_screen.dart: weekly, monthly",
+ "_what_src": "TopoX/Resources/Geodata/crs-catalog.json (250 countries, 1345 CRS, accuracy per CRS, OSTN15 bundled), identical file in topox_android/assets/geodata; GridDefinition.swift AccuracyStatement",
  "what": {
-  "en": "TopoXY converts coordinates between GPS (WGS84) and six national grids (Romania Stereo70 and others listed in the app), shows points on a map, measures distance, bearing, area and perimeter, and estimates elevation and slope.",
-  "ro": "TopoXY convertește coordonate între GPS (WGS84) și șase sisteme naționale (Stereo70 pentru România și celelalte listate în aplicație), afișează puncte pe hartă, măsoară distanțe, azimut, arii și perimetre și estimează altitudinea și panta."
+  "en": "TopoXY converts coordinates between GPS (WGS84) and the national grids of 250 countries and territories (Romania Stereo70 and the others listed in the app), shows points on a map, measures distance, bearing, area and perimeter, and estimates elevation and slope.",
+  "ro": "TopoXY convertește coordonate între GPS (WGS84) și grilele naționale din 250 de țări și teritorii (Stereo70 pentru România și celelalte listate în aplicație), afișează puncte pe hartă, măsoară distanțe, azimut, arii și perimetre și estimează altitudinea și panta."
  },
  "disclaimers": [
   {
-   "en": "Conversions use standard published EPSG transformations without national correction grids, so results can differ from official values by about 1 to 4 metres depending on the country (the app shows the expected accuracy). Elevation and slope are estimates from Mapbox terrain data. GPS position depends on your device.",
-   "ro": "Conversiile folosesc transformări EPSG standard publicate, fără grilele naționale de corecție, deci rezultatele pot diferi de valorile oficiale cu aproximativ 1 până la 4 metri, în funcție de țară (aplicația arată precizia estimată). Altitudinea și panta sunt estimări din datele de teren Mapbox. Poziția GPS depinde de dispozitiv."
+   "en": "Conversions use standard published EPSG transformations, with an official correction grid only where the app includes one (Great Britain), so results can differ from official values by about 1 metre or more depending on the grid (the app shows the expected accuracy, or says when none is published). Elevation and slope are estimates from Mapbox terrain data. GPS position depends on your device.",
+   "ro": "Conversiile folosesc transformări EPSG standard publicate, cu grilă oficială de corecție doar acolo unde aplicația o include (Marea Britanie), deci rezultatele pot diferi de valorile oficiale cu aproximativ 1 metru sau mai mult, în funcție de grilă (aplicația arată precizia estimată sau îți spune când nu e publicată). Altitudinea și panta sunt estimări din datele de teren Mapbox. Poziția GPS depinde de dispozitiv."
   },
   {
    "en": "TopoXY is a working aid, not a certified surveying instrument. Do not use it alone for cadastre, property boundaries, construction, legal documents or navigation where an error could cause harm; check results with a licensed surveyor or official sources.",
