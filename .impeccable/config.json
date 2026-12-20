@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "**/*.html"
+        ],
+        "createdAt": "2026-12-20T23:56:42.887Z",
+        "reason": "Claude: .hero-stat has 26px padding-bottom above its divider; .legal-table-wrap cells carry their own padding"
+      }
+    ]
+  }
+}

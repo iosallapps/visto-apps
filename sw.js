@@ -1,5 +1,5 @@
 /* Visto Apps service worker. VERSION is written by tools/build.py on every build. */
-const VERSION = "1f72f29664";
+const VERSION = "7b92f0fe3d";
 const CORE = "visto-core-" + VERSION;
 const RUNTIME = "visto-runtime-" + VERSION;
 const PRECACHE = [
