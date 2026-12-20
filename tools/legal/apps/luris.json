@@ -2,7 +2,7 @@
  "slug": "luris",
  "name": "Luris",
  "site": "https://lurisapp.com",
- "updated": "2026-11-15",
+ "updated": "2026-12-20",
  "platforms": [
   "ios"
  ],
@@ -247,11 +247,11 @@
   "trial": true,
   "lifetime": true,
   "what": {
-   "en": "Luris is free to download and free to use for steps, activity history, GPS walks, runs and rides, saving to Apple Health, the leaderboard, challenges, habits, badges and widgets. Luris Pro unlocks the generated six-week plan with the exercise library, the custom workout builder, progress photos with the body charts, and Share Studio, and removes ads. It is sold as a weekly or monthly auto-renewing subscription, as a yearly subscription in a special offer, or as a one-time lifetime purchase. What each plan costs, and whether a free trial is available to you, is shown in the app before you buy.",
-   "ro": "Luris se descarcă gratuit și este gratuit pentru pași, istoricul activității, plimbări, alergări și ture cu GPS, salvarea în Apple Health, clasament, provocări, obiceiuri, insigne și widgeturi. Luris Pro deblochează planul generat pe șase săptămâni cu biblioteca de exerciții, constructorul de antrenamente proprii, fotografiile de progres cu graficele corporale și Share Studio, și elimină reclamele. Se vinde ca abonament săptămânal sau lunar cu reînnoire automată, ca abonament anual într-o ofertă specială sau ca achiziție unică pe viață. Cât costă fiecare plan și dacă ai disponibilă o perioadă de probă gratuită apare în aplicație înainte de cumpărare."
+   "en": "Luris is free to download and free to use for steps, activity history, GPS walks, runs and rides, saving to Apple Health, the leaderboard, challenges, habits, badges and widgets. Luris Pro unlocks the generated six-week plan with the exercise library, the custom workout builder, progress photos with the body charts, and Share Studio, and removes ads. It is sold as a weekly, monthly or yearly auto-renewing subscription, or as a one-time lifetime purchase. Some offers in the app reduce the first period of a subscription or the lifetime purchase. What each plan costs, and whether a free trial is available to you, is shown in the app before you buy.",
+   "ro": "Luris se descarcă gratuit și este gratuit pentru pași, istoricul activității, plimbări, alergări și ture cu GPS, salvarea în Apple Health, clasament, provocări, obiceiuri, insigne și widgeturi. Luris Pro deblochează planul generat pe șase săptămâni cu biblioteca de exerciții, constructorul de antrenamente proprii, fotografiile de progres cu graficele corporale și Share Studio, și elimină reclamele. Se vinde ca abonament săptămânal, lunar sau anual cu reînnoire automată sau ca achiziție unică pe viață. Unele oferte din aplicație reduc costul primei perioade a unui abonament sau al achiziției pe viață. Cât costă fiecare plan și dacă ai disponibilă o perioadă de probă gratuită apare în aplicație înainte de cumpărare."
   }
  },
- "_purchases_src": "AppFeature.swift:20-62 (free vs paid list); RevenueCatConfig.swift:29-47 (luris.pro.weekly, monthly, yearly, lifetime, lifetime.offer; entitlement pro); StorePlanMapping.swift (paywall sells week, month and regular lifetime; the special offer sells year and discounted lifetime); SubscriptionPlan.swift IntroOffer from the store per Apple Account; AdMobManager.swift isPro includes trial",
+ "_purchases_src": "AppFeature.swift:20-62 (free vs paid list); RevenueCatConfig.swift:29-47 (luris.pro.weekly, monthly, yearly, lifetime, lifetime.offer; entitlement pro); PremiumViewModel.swift planOrder (1.3 paywall sells week, month, year and lifetime); SpecialOfferCatalog.swift (special offer: lifetime + yearly; welcome offer: discounted lifetime luris.pro.lifetime.offer + yearly); GiftOffer.swift (gift50 promotional offers on the first week, month or year); TrialCancelledOffer (lifetime offer after a cancelled trial); SubscriptionPlan.swift IntroOffer from the store per Apple Account; AdMobManager.swift isPro includes trial",
  "what": {
   "en": "Luris is a step and fitness tracker for iPhone. It reads your steps and activity from Apple Health, records walks, runs and bike rides with GPS and a route map, builds a six-week plan from a bundled library of 873 exercises, tracks progress with photos and body charts, and offers an optional weekly steps leaderboard on Apple's Game Center.",
   "ro": "Luris este o aplicație de pași și fitness pentru iPhone. Citește pașii și activitatea din Apple Health, înregistrează plimbări, alergări și ture cu bicicleta cu GPS și hartă a traseului, construiește un plan pe șase săptămâni dintr-o bibliotecă inclusă de 873 de exerciții, urmărește progresul cu fotografii și grafice corporale și oferă un clasament opțional de pași săptămânal în Game Center-ul Apple."
