@@ -2,7 +2,7 @@
  "slug": "kupfra",
  "name": "Kupfra",
  "site": "https://kupfra.com",
- "updated": "2026-11-15",
+ "updated": "2026-12-20",
  "platforms": [
   "ios"
  ],
@@ -52,11 +52,11 @@
    "link": "https://firebase.google.com/support/privacy",
    "en": {
     "data": "A random Firebase installation ID, app version, device model, OS, language, IP address.",
-    "why": "Fetching app settings we can change without an update: the layout of the unlock screen shown during onboarding and the plan it selects first. Runs at every launch and does not wait for the consent form."
+    "why": "Fetching app settings we can change without an update: the layout of the full-access screen shown during onboarding, the plan it selects first and whether that screen can be closed. Runs at every launch and does not wait for the consent form."
    },
    "ro": {
     "data": "Un ID aleatoriu al instalării Firebase, versiunea aplicației, modelul dispozitivului, sistemul, limba, adresa IP.",
-    "why": "Preluarea setărilor aplicației pe care le putem schimba fără actualizare: aspectul ecranului de deblocare din onboarding și planul selectat primul. Rulează la fiecare pornire și nu așteaptă formularul de consimțământ."
+    "why": "Preluarea setărilor aplicației pe care le putem schimba fără actualizare: aspectul ecranului de acces complet din onboarding, planul selectat primul și dacă acel ecran se poate închide. Rulează la fiecare pornire și nu așteaptă formularul de consimțământ."
    },
    "basis": [
     "legit"
@@ -68,7 +68,7 @@
    "transfer": true
   }
  },
- "_extra_services_src": "AdMob: Core/Monetization/MonetizationMoments.swift (interstitial after calculator closed, export, project saved), AdMobManager.swift, AppOpenAdPolicy.swift, ads skipped when isProOrDebug; Remote Config: Core/Monetization/RemoteConfigService.swift keys onboarding_paywall_style and onboarding_default_plan, fetchAndActivate at launch (AppDelegate.swift:34)",
+ "_extra_services_src": "AdMob: Core/Monetization/MonetizationMoments.swift (interstitial after calculator closed, export, project saved), AdMobManager.swift, AppOpenAdPolicy.swift, ads skipped when isProOrDebug; Remote Config: Core/Monetization/RemoteConfigService.swift keys onboarding_paywall_style, onboarding_default_plan and paywall_mode (PaywallMode.swift, soft/hard), fetchAndActivate at launch (AppDelegate.swift:34)",
  "permissions": [
   "camera",
   "tracking"
@@ -101,8 +101,8 @@
    "ro": "Statisticile rămân oprite până când Kupfra află dacă ai nevoie de consimțământ. Acolo unde consimțământul este cerut (SEE, Regatul Unit, Elveția), pornesc doar dacă accepți în formular stocarea de informații pe dispozitiv și măsurarea; în rest, după ce Google confirmă că nu e nevoie. Evenimentele de dinainte de decizie se rețin în memorie și se aruncă dacă statisticile rămân oprite. Raportează doar instalările din App Store, nu și versiunile de test."
   },
   {
-   "en": "Events describe how the app is used, such as app opens, onboarding steps, features opened, unlock and offer screens, purchases with plan, price and currency, and your answers to permission prompts. They do not contain your projects or the values you enter.",
-   "ro": "Evenimentele descriu cum este folosită aplicația, de exemplu deschideri, pașii din onboarding, funcții deschise, ecranele de deblocare și de ofertă, achiziții cu plan, preț și monedă și răspunsurile la solicitările de permisiuni. Nu conțin proiectele sau valorile introduse."
+   "en": "Events describe how the app is used, such as app opens, onboarding steps, features opened, full-access and offer screens, purchases with plan, price and currency, and your answers to permission prompts. They do not contain your projects or the values you enter.",
+   "ro": "Evenimentele descriu cum este folosită aplicația, de exemplu deschideri, pașii din onboarding, funcții deschise, ecranele de acces complet și de ofertă, achiziții cu plan, preț și monedă și răspunsurile la solicitările de permisiuni. Nu conțin proiectele sau valorile introduse."
   },
   {
    "en": "Crash reports go to Firebase Crashlytics when the app crashes. They are not controlled by the consent form, on the basis of our legitimate interest in a working app, and contain none of your project data.",
@@ -125,8 +125,8 @@
   "trial": true,
   "lifetime": true,
   "what": {
-   "en": "Kupfra is free to download, with the straight stair, the cable size calculator, the concrete and screed calculator, up to 3 saved projects and ads. The unlock adds every stair type, every calculator, design options, the materials and cost estimate, client PDFs, PDF and text export, camera measuring and unlimited projects, and removes the ads. It is sold as a weekly or monthly auto-renewing subscription or as a one-time lifetime purchase; a yearly subscription may be offered in a special offer. A free trial may be offered on the weekly or monthly plan to Apple Accounts that are eligible for it; the trial length is shown before you subscribe.",
-   "ro": "Kupfra se descarcă gratuit, cu scara dreaptă, calculatorul de secțiune a cablului, calculatorul de beton și șapă, până la 3 proiecte salvate și reclame. Deblocarea adaugă toate tipurile de scări, toate calculatoarele, opțiunile de design, devizul de materiale și costuri, PDF-uri pentru client, export PDF și text, măsurarea cu camera și proiecte nelimitate, și elimină reclamele. Se vinde ca abonament săptămânal sau lunar cu reînnoire automată ori ca achiziție unică pe viață; un abonament anual poate fi oferit într-o ofertă specială. O perioadă de probă gratuită poate fi oferită pe planul săptămânal sau lunar conturilor Apple eligibile; durata se arată înainte să te abonezi."
+   "en": "Kupfra is free to download, with the straight stair, the cable size calculator, the concrete and screed calculator, up to 3 saved projects and ads. Full access adds every stair type, every calculator, design options, the materials and cost estimate, client PDFs, PDF and text export, camera measuring and unlimited projects, and removes the ads. It is sold as a weekly or monthly auto-renewing subscription or as a one-time lifetime purchase; a yearly subscription may be offered in a special offer. A free trial may be offered on the weekly or monthly plan to Apple Accounts that are eligible for it; the trial length is shown before you subscribe.",
+   "ro": "Kupfra se descarcă gratuit, cu scara dreaptă, calculatorul de secțiune a cablului, calculatorul de beton și șapă, până la 3 proiecte salvate și reclame. Accesul complet adaugă toate tipurile de scări, toate calculatoarele, opțiunile de design, devizul de materiale și costuri, PDF-uri pentru client, export PDF și text, măsurarea cu camera și proiecte nelimitate, și elimină reclamele. Se vinde ca abonament săptămânal sau lunar cu reînnoire automată ori ca achiziție unică pe viață; un abonament anual poate fi oferit într-o ofertă specială. O perioadă de probă gratuită poate fi oferită pe planul săptămânal sau lunar conturilor Apple eligibile; durata se arată înainte să te abonezi."
   }
  },
  "_purchases_src": "Core/Monetization/PaywallViewModel.swift (weekly, monthly via Switch to monthly, lifetime cards; trialDays from the store product and isTrialEligible), StoreOfferings.swift + SpecialOfferCatalog.swift ($rc_annual offer.yearly), Core/Store/Entitlements.swift UnlockFeature, Modules/Calculators/CalculatorTool.swift:19 isFree = cableSize or concrete, Core/Projects/Project.swift:52 freeProjectLimit = 3, AdMobManager (ads skipped when isProOrDebug). Whether a trial is live in ASC today is unverified (Kupfra.storekit has 3-day trials on weekly and monthly)",
