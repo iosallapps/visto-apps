@@ -11,6 +11,72 @@
         ],
         "createdAt": "2026-12-20T23:56:42.887Z",
         "reason": "Claude: .hero-stat has 26px padding-bottom above its divider; .legal-table-wrap cells carry their own padding"
+      },
+      {
+        "rule": "overused-font",
+        "value": "instrument serif",
+        "createdAt": "2026-12-23T18:44:47.285Z",
+        "reason": "Owner kept the colourful mockup world on 2026-12-23 after rejecting a redesign twice ('it was cooler before', 'all good'); part of that identity"
+      },
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "createdAt": "2026-12-23T18:44:47.406Z",
+        "reason": "Owner kept the colourful mockup world on 2026-12-23 after rejecting a redesign twice ('it was cooler before', 'all good'); part of that identity"
+      },
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "**/*.html"
+        ],
+        "createdAt": "2026-12-23T18:44:47.695Z",
+        "reason": "Owner kept the colourful mockup world on 2026-12-23 after rejecting a redesign twice ('it was cooler before', 'all good'); part of that identity"
+      },
+      {
+        "rule": "italic-serif-display",
+        "value": "*",
+        "files": [
+          "**/*.html"
+        ],
+        "createdAt": "2026-12-23T18:44:47.989Z",
+        "reason": "Owner kept the colourful mockup world on 2026-12-23 after rejecting a redesign twice ('it was cooler before', 'all good'); part of that identity"
+      },
+      {
+        "rule": "kicker-above-heading",
+        "value": "*",
+        "files": [
+          "**/*.html"
+        ],
+        "createdAt": "2026-12-23T18:44:48.462Z",
+        "reason": "Owner kept the colourful mockup world on 2026-12-23 after rejecting a redesign twice ('it was cooler before', 'all good'); part of that identity"
+      },
+      {
+        "rule": "radial-halo",
+        "value": "*",
+        "files": [
+          "**/*.html"
+        ],
+        "createdAt": "2026-12-23T18:44:48.740Z",
+        "reason": "Owner kept the colourful mockup world on 2026-12-23 after rejecting a redesign twice ('it was cooler before', 'all good'); part of that identity"
+      },
+      {
+        "rule": "repeating-stripes-gradient",
+        "value": "*",
+        "files": [
+          "**/*.html"
+        ],
+        "createdAt": "2026-12-23T18:44:48.867Z",
+        "reason": "Owner kept the colourful mockup world on 2026-12-23 after rejecting a redesign twice ('it was cooler before', 'all good'); part of that identity"
+      },
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "css/styles.css"
+        ],
+        "createdAt": "2026-12-23T18:44:49.528Z",
+        "reason": "Owner kept the colourful mockup world on 2026-12-23 after rejecting a redesign twice ('it was cooler before', 'all good'); part of that identity"
       }
     ]
   }
