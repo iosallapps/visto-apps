@@ -29,6 +29,7 @@ SCHEMA_CATEGORY = {
     "agrondo": "BusinessApplication", "luris": "HealthApplication", "appsrank": "DeveloperApplication",
     "topoxy": "TravelApplication", "kipply": "UtilitiesApplication", "serenity": "HealthApplication",
     "shelfready": "MultimediaApplication", "jinglemoon": "EntertainmentApplication",
+    "amavi": "HealthApplication", "sayloud": "UtilitiesApplication", "sayloud-prompter": "MultimediaApplication",
 }
 
 GEN_SEO = re.compile(r"\s*<!--gen:seo-->.*?<!--/gen:seo-->", re.S)

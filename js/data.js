@@ -129,6 +129,36 @@ window.VISTO = {
         en: "Calculators for concrete, tiles, stairs and electrical work, built on real building standards.",
         ro: "Calcule pentru beton, gresie, scări și instalații electrice, după standardele reale de construcții."
       }
+    },
+    {
+      slug: "amavi", site: "https://amaviapp.com/", privacy: "https://amaviapp.com/privacy.html", terms: "https://amaviapp.com/terms.html", name: "Amavi", category: "lifestyle",
+      colors: ["#e0679a", "#7a2a6a"],
+      store: "https://apps.apple.com/us/app/amavi-period-tracker/id6833096412",
+      subtitle: { en: "Period Tracker", ro: "Calendar menstrual" },
+      text: {
+        en: "A calm period and cycle tracker: log your days in one tap and know what is coming.",
+        ro: "Un calendar menstrual liniștit: notezi zilele cu o atingere și știi ce urmează."
+      }
+    },
+    {
+      slug: "sayloud", site: "https://sayloudapp.com/speech-to-text/", privacy: "https://sayloudapp.com/privacy.html", terms: "https://sayloudapp.com/terms.html", name: "Sayloud", category: "productivity",
+      colors: ["#3b9cf0", "#1d3f8a"],
+      store: "https://apps.apple.com/us/app/sayloud-speech-to-text/id6840684756",
+      subtitle: { en: "Speech to Text", ro: "Transcriere vocală" },
+      text: {
+        en: "Turn speech into text you can edit, share and export, on your iPhone, without sending your voice anywhere.",
+        ro: "Transformi vorbirea în text pe care îl editezi, trimiți și exporți, pe iPhone, fără să-ți trimiți vocea nicăieri."
+      }
+    },
+    {
+      slug: "sayloud-prompter", site: "https://sayloudapp.com/teleprompter/", privacy: "https://sayloudapp.com/privacy.html", terms: "https://sayloudapp.com/terms.html", name: "Sayloud Teleprompter", category: "productivity",
+      colors: ["#f29a2e", "#6a3c10"],
+      store: "https://apps.apple.com/us/app/sayloud-teleprompter/id6840685000",
+      subtitle: { en: "Teleprompter", ro: "Teleprompter" },
+      text: {
+        en: "Your script right beside the lens, scrolling with your voice, so you look at the camera and sound natural.",
+        ro: "Textul stă lângă obiectiv și derulează după vocea ta, ca să privești camera și să sune natural."
+      }
     }
   ]
 };
@@ -137,7 +167,7 @@ window.VISTO = {
 // so there is one copy of every English sentence.
 window.VISTO_RO = {
   "meta.home.title": "Visto Apps | Studio de aplicații mobile utile pentru iPhone",
-  "meta.home.desc": "Visto Apps este studioul independent din spatele aplicațiilor JingleMoon, TopoXY, Agrondo, Kipply, Luris, Pdfino, Darc, ShelfReady, AppsRank, Serenity și Kupfra.",
+  "meta.home.desc": "Visto Apps este studioul independent din spatele aplicațiilor JingleMoon, TopoXY, Agrondo, Kipply, Luris, Pdfino, Darc, ShelfReady, AppsRank, Serenity, Kupfra, Amavi și Sayloud.",
   "meta.apps.title": "Aplicațiile noastre: TopoXY, Agrondo, Kipply, Pdfino | Visto Apps",
   "meta.apps.desc": "Toate aplicațiile Visto Apps: comprimi PDF-uri, cureți poze, convertești coordonate Stereo 70, măsori terenuri, numeri pașii și altele, pe iPhone.",
   "meta.about.title": "Despre Visto Apps | Studio independent de aplicații mobile",
@@ -172,10 +202,6 @@ window.VISTO_RO = {
   "home.kicker": "Studio de aplicații mobile",
   "home.title": "Idei de zi cu zi.<br><em>Aplicații</em> remarcabile.",
   "home.lede": "Creăm aplicații mobile gândite atent, care fac treburile de zi cu zi<br class=\"br-wide\"> mai simple, mai inteligente și mai plăcute.",
-  "home.stat.apps": "Aplicații",
-  "home.stat.downloads": "Descărcări",
-  "home.stat.rating": "Notă medie",
-  "home.stat.platforms": "iOS și<br>Android",
   "home.explore": "Vezi aplicațiile",
   "home.apps.kicker": "Aplicațiile noastre",
   "home.apps.title": "O colecție de aplicații utile, în creștere.",
@@ -196,7 +222,7 @@ window.VISTO_RO = {
   "apps.empty": "Nicio aplicație nu se potrivește căutării.",
   "apps.search": "Caută după nume sau funcție",
   "apps.cta.title": "Găsește aplicația potrivită.",
-  "apps.cta.text": "Descoperă toată colecția și vezi cum îți pot face aplicațiile noastre<br class=\"br-wide\"> treburile de zi cu zi mai ușoare.",
+  "apps.cta.text": "Descoperă toată colecția și vezi cum îți pot face aplicațiile noastre treburile de zi cu zi mai ușoare.",
   "apps.cta.button": "Vezi aplicațiile",
   "app.open": "Deschide în App Store",
 

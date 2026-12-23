@@ -188,7 +188,8 @@
     });
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeAll(); });
     document.addEventListener("click", function (e) {
-      if (!header.contains(e.target)) closeAll();
+      // composedPath, not contains(): the menu button swaps its icon on click, which detaches e.target
+      if (e.composedPath().indexOf(header) < 0) closeAll();
     });
     var onScroll = function () { header.classList.toggle("is-scrolled", window.scrollY > 8); };
     window.addEventListener("scroll", onScroll, { passive: true });
@@ -284,9 +285,15 @@
     if (!btn) return;
     btn.addEventListener("click", function () {
       var label = btn.querySelector("[data-i18n]");
+      label.classList.add("swap-label");
+      // swap the text while it is blurred, so old and new read as one change
+      var swap = function (fn) {
+        label.classList.add("is-swapping");
+        setTimeout(function () { fn(); label.classList.remove("is-swapping"); }, 140);
+      };
       var done = function () {
-        label.textContent = lang === "ro" ? RO["contact.card.copied"] : "Address copied";
-        setTimeout(function () { applyStrings(); }, 2000);
+        swap(function () { label.textContent = lang === "ro" ? RO["contact.card.copied"] : "Address copied"; });
+        setTimeout(function () { swap(applyStrings); }, 2000);
       };
       if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(V.email).then(done, function () {});
     });
