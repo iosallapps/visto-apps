@@ -363,6 +363,10 @@ em, .accent {
 .legal .h2 { margin-bottom: 6px; }
 .legal .muted { margin-bottom: 28px; font-size: 14px; }
 .legal p { margin-bottom: 16px; color: var(--text-2); line-height: 1.65; }
+.legal h2.h3 { margin: 34px 0 12px; }
+.legal ul { margin: 0 0 16px; padding-left: 22px; color: var(--text-2); line-height: 1.65; }
+.legal li { margin-bottom: 8px; }
+.legal strong { color: var(--text); }
 
 /* ---------- footer ---------- */
 .site-footer { position: relative; background: rgba(1, 26, 70, .55); border-top: 1px solid rgba(255,255,255,.08); }
