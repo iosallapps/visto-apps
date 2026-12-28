@@ -1,0 +1,5 @@
+{
+  "paywall_mode": "soft",
+  "onboarding_paywall_style": "cards",
+  "post_onboarding_paywall": "offer"
+}

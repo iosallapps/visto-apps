@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Minitopia for iPhone and iPad. Last updated: December 28, 2026.
+Minitopia for iPhone and iPad. Last updated: December 29, 2026.
 
 ## The short version
 
@@ -27,7 +27,7 @@ The app needs some information to work. It is saved in the app's own storage on 
 
 We do not collect your child's profile, answers or progress, and we have no server that receives them.
 
-The app does not send anything to us and does not contact our website by itself. The only connection it makes is to Apple, for plans and purchases.
+The app makes one request to our own website: it downloads a small settings file that tells it which version of the plans screen to show to parents. The request carries no name, no account, no device identifier and no cookies, and nothing about your child. Like any web request, it shows the IP address of your connection to the company that hosts our website (see "Our website" below). We do not receive that address, we do not use it to identify or follow anyone, and we do not combine it with anything else. If there is no connection, the app works without the file. Apart from this file, the app connects only to Apple, for plans and purchases.
 
 ## What Apple handles
 
@@ -46,8 +46,8 @@ If you allow notifications, the app can schedule reminders for you, for example 
 
 Minitopia is made for young children, so we designed it to work without collecting their information.
 
-- **United States (COPPA).** The app does not ask children under 13 for personal information. It does not send us any information about your child.
-- **European Union and United Kingdom (GDPR and UK GDPR).** Your child's profile and progress stay out of our reach, and we do not ask a child for consent to anything.
+- **United States (COPPA).** The app does not ask children under 13 for personal information. It does not send us any information about your child. The IP address seen when the settings file is downloaded serves only to deliver the file and keep the website secure, not to contact or profile anyone.
+- **European Union and United Kingdom (GDPR and UK GDPR).** Your child's profile and progress stay out of our reach, and we do not ask a child for consent to anything. The legal basis for delivering the settings file is our legitimate interest in running the app.
 - **The parental gate** keeps children away from purchases, links and the parent area. It is a safety step. It does not count as your consent to any use of data, and we do not treat it that way.
 
 If you believe a child has sent us personal information, for example by email, write to us and we will delete it.
@@ -58,7 +58,7 @@ If you email us, we receive your address and what you write. We use them only to
 
 ## Our website
 
-The website where this policy is published has no cookies, no analytics and no forms that send information to us. Your browser may keep your language choice and a copy of the site's own files, so that pages load faster. You can clear them in your browser settings. The company that hosts the website, GitHub (https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement), receives the technical information every web request contains, such as an IP address, and may keep it for security. The legal basis is our legitimate interest in running a safe website. GitHub can process it in the United States.
+The website where this policy is published has no cookies, no analytics and no forms that send information to us. Your browser may keep your language choice and a copy of the site's own files, so that pages load faster. You can clear them in your browser settings. The company that hosts the website, GitHub (https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement), receives the technical information every web request contains, such as an IP address, including the app's request for its settings file, and may keep it for security. The legal basis is our legitimate interest in running a safe website. GitHub can process it in the United States.
 
 Apple and GitHub explain in their own privacy policies, linked above, how they protect personal data they transfer outside the European Economic Area.
 

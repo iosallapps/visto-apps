@@ -1,6 +1,6 @@
 # Politica de confidențialitate
 
-Minitopia pentru iPhone și iPad. Ultima actualizare: 28 decembrie 2026.
+Minitopia pentru iPhone și iPad. Ultima actualizare: 29 decembrie 2026.
 
 ## Pe scurt
 
@@ -27,7 +27,7 @@ Aplicația are nevoie de câteva informații ca să funcționeze. Ele sunt salva
 
 Nu colectăm profilul, răspunsurile sau progresul copilului și nu avem un server care să le primească.
 
-Aplicația nu ne trimite nimic și nu contactează singură site-ul nostru. Singura conexiune pe care o face este cu Apple, pentru planuri și achiziții.
+Aplicația face o singură cerere către site-ul nostru: descarcă un mic fișier de setări, care îi spune ce versiune a ecranului cu planuri să le arate părinților. Cererea nu conține nume, cont, identificator de dispozitiv sau cookie-uri și nici ceva despre copil. Ca la orice cerere web, compania care ne găzduiește site-ul vede adresa IP a conexiunii dumneavoastră (vedeți „Site-ul nostru” mai jos). Noi nu primim această adresă, nu o folosim ca să identificăm sau să urmărim pe cineva și nu o combinăm cu alte date. Fără conexiune, aplicația funcționează și fără acest fișier. În afară de acest fișier, aplicația se conectează doar la Apple, pentru planuri și achiziții.
 
 ## Ce gestionează Apple
 
@@ -46,8 +46,8 @@ Dacă permiteți notificările, aplicația poate programa mementouri pentru dumn
 
 Minitopia este făcută pentru copii mici, așa că am construit-o să funcționeze fără să le colecteze informațiile.
 
-- **Statele Unite (COPPA).** Aplicația nu cere informații personale copiilor sub 13 ani. Nu ne trimite nicio informație despre copil.
-- **Uniunea Europeană și Regatul Unit (GDPR și UK GDPR).** Nu avem acces la profilul și progresul copilului și nu cerem unui copil consimțământul pentru nimic.
+- **Statele Unite (COPPA).** Aplicația nu cere informații personale copiilor sub 13 ani. Nu ne trimite nicio informație despre copil. Adresa IP vizibilă la descărcarea fișierului de setări servește doar la livrarea fișierului și la securitatea site-ului, nu la contactarea cuiva sau la crearea unui profil.
+- **Uniunea Europeană și Regatul Unit (GDPR și UK GDPR).** Nu avem acces la profilul și progresul copilului și nu cerem unui copil consimțământul pentru nimic. Temeiul legal pentru livrarea fișierului de setări este interesul nostru legitim de a asigura funcționarea aplicației.
 - **Poarta parentală** ține copiii departe de achiziții, de linkuri și de zona pentru părinți. Este o măsură de siguranță. Nu reprezintă acordul dumneavoastră pentru folosirea unor date și nu o tratăm așa.
 
 Dacă ați aflat că un copil ne-a trimis informații personale, de exemplu prin email, scrieți-ne și le ștergem.
@@ -58,7 +58,7 @@ Dacă ne trimiteți un email, primim adresa și mesajul dumneavoastră. Le folos
 
 ## Site-ul nostru
 
-Site-ul pe care este publicată această politică nu are cookie-uri, instrumente de analiză sau formulare care să ne trimită informații. Browserul poate păstra limba aleasă și o copie a fișierelor site-ului, ca paginile să se încarce mai repede. Le puteți șterge din setările browserului. Compania care găzduiește site-ul, GitHub (https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement), primește informațiile tehnice pe care le conține orice cerere web, cum ar fi adresa IP, și le poate păstra din motive de securitate. Temeiul legal este interesul nostru legitim de a avea un site sigur. GitHub le poate prelucra în Statele Unite.
+Site-ul pe care este publicată această politică nu are cookie-uri, instrumente de analiză sau formulare care să ne trimită informații. Browserul poate păstra limba aleasă și o copie a fișierelor site-ului, ca paginile să se încarce mai repede. Le puteți șterge din setările browserului. Compania care găzduiește site-ul, GitHub (https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement), primește informațiile tehnice pe care le conține orice cerere web, cum ar fi adresa IP, inclusiv la cererea aplicației pentru fișierul de setări, și le poate păstra din motive de securitate. Temeiul legal este interesul nostru legitim de a avea un site sigur. GitHub le poate prelucra în Statele Unite.
 
 Apple și GitHub explică în propriile politici de confidențialitate, menționate mai sus, cum protejează datele personale pe care le transferă în afara Spațiului Economic European.
 
