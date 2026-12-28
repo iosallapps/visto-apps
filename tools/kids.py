@@ -50,11 +50,11 @@ TEXT = {
         "support_title": f"Suport {APP}",
         "faq": [
             ("Am uitat PIN-ul de părinte",
-             "Pe ecranul PIN, atingeți Ai uitat PIN-ul?, confirmați cu Face ID, Touch ID sau codul dispozitivului, apoi alegeți un PIN nou. PIN-ul vechi funcționează până când îl salvați pe cel nou. Dacă dispozitivul nu are cod de acces, setați-l întâi din aplicația Setări."),
+             "Pe ecranul PIN, atingeți Ai uitat PIN-ul?, confirmați cu Face ID, Touch ID sau codul dispozitivului, apoi alegeți un PIN nou. PIN-ul vechi funcționează până când îl salvați pe cel nou. Dacă dispozitivul nu are cod de acces, setați-l întâi din aplicația Configurări."),
             ("Cum îmi recuperez planul pe un dispozitiv nou?",
              "În zona pentru părinți, la Abonament, atingeți Restaurează achizițiile. Folosiți același cont Apple cu care ați cumpărat planul."),
             ("Cum anulez abonamentul?",
-             f"Deschideți aplicația Setări, atingeți numele dumneavoastră, apoi Abonamente, apoi {APP}. Ștergerea aplicației nu anulează abonamentul. După anulare, accesul continuă până la sfârșitul perioadei plătite."),
+             f"Deschideți aplicația Configurări, atingeți numele dumneavoastră, apoi Abonamente, apoi {APP}. Ștergerea aplicației nu anulează abonamentul. După anulare, accesul continuă până la sfârșitul perioadei plătite."),
             ("Cum cer o rambursare?",
              'Apple se ocupă de plăți și rambursări. Cereți-o la <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>.'),
             ("Unde este progresul copilului?",
