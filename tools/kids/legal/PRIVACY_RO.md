@@ -1,6 +1,6 @@
 # Politica de confidențialitate
 
-Minitopia pentru iPhone și iPad. Ultima actualizare: 22 decembrie 2026.
+Minitopia pentru iPhone și iPad. Ultima actualizare: 28 decembrie 2026.
 
 ## Pe scurt
 
@@ -58,7 +58,9 @@ Dacă ne trimiteți un email, primim adresa și mesajul dumneavoastră. Le folos
 
 ## Site-ul nostru
 
-Site-ul pe care este publicată această politică nu are cookie-uri, instrumente de analiză sau formulare. Poate păstra în browser limba aleasă. Compania care îl găzduiește, GitHub (https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement), primește informațiile tehnice pe care le conține orice cerere web, cum ar fi adresa IP, și le poate păstra din motive de securitate. GitHub le poate prelucra în Statele Unite.
+Site-ul pe care este publicată această politică nu are cookie-uri, instrumente de analiză sau formulare care să ne trimită informații. Browserul poate păstra limba aleasă și o copie a fișierelor site-ului, ca paginile să se încarce mai repede. Le puteți șterge din setările browserului. Compania care găzduiește site-ul, GitHub (https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement), primește informațiile tehnice pe care le conține orice cerere web, cum ar fi adresa IP, și le poate păstra din motive de securitate. Temeiul legal este interesul nostru legitim de a avea un site sigur. GitHub le poate prelucra în Statele Unite.
+
+Apple și GitHub explică în propriile politici de confidențialitate, menționate mai sus, cum protejează datele personale pe care le transferă în afara Spațiului Economic European.
 
 ## Ștergerea datelor
 

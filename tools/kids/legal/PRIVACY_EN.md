@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Minitopia for iPhone and iPad. Last updated: December 22, 2026.
+Minitopia for iPhone and iPad. Last updated: December 28, 2026.
 
 ## The short version
 
@@ -58,7 +58,9 @@ If you email us, we receive your address and what you write. We use them only to
 
 ## Our website
 
-The website where this policy is published has no cookies, no analytics and no forms. It may remember your language choice in your browser. The company that hosts it, GitHub (https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement), receives the technical information every web request contains, such as an IP address, and may keep it for security. GitHub can process it in the United States.
+The website where this policy is published has no cookies, no analytics and no forms that send information to us. Your browser may keep your language choice and a copy of the site's own files, so that pages load faster. You can clear them in your browser settings. The company that hosts the website, GitHub (https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement), receives the technical information every web request contains, such as an IP address, and may keep it for security. The legal basis is our legitimate interest in running a safe website. GitHub can process it in the United States.
+
+Apple and GitHub explain in their own privacy policies, linked above, how they protect personal data they transfer outside the European Economic Area.
 
 ## Deleting your data
 
