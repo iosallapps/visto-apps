@@ -1,17 +1,17 @@
 # Politica de confidențialitate
 
-Minitopia pentru iPhone și iPad. Ultima actualizare: 29 decembrie 2026.
+Ottimundo pentru iPhone și iPad. Ultima actualizare: 31 decembrie 2026.
 
 ## Pe scurt
 
-- Minitopia nu vă cere, nici dumneavoastră, nici copilului, un cont, o adresă de email, locația, fotografii, contacte, camera sau microfonul.
+- Ottimundo nu vă cere, nici dumneavoastră, nici copilului, un cont, o adresă de email, locația, fotografii, contacte, camera sau microfonul.
 - Aplicația nu are reclame, instrumente de analiză sau urmărire. Nu conține cod de la companii de publicitate, de analiză sau de la rețele sociale.
 - Profilul și progresul copilului sunt păstrate pe dispozitivul dumneavoastră. Nu le primim și nu le putem vedea.
 - Plățile sunt gestionate de Apple. Nu vedem niciodată datele cardului.
 
 ## Cine suntem
 
-Minitopia este creată de Darius Cirjan („noi”), dezvoltator independent. Pentru orice întrebare despre confidențialitate, scrieți la iosallapps@icloud.com. Pentru puținele date personale descrise mai jos, cum ar fi un email pe care ni-l trimiteți, operatorul de date este Darius Cirjan.
+Ottimundo este creată de Darius Cirjan („noi”), dezvoltator independent. Pentru orice întrebare despre confidențialitate, scrieți la iosallapps@icloud.com. Pentru puținele date personale descrise mai jos, cum ar fi un email pe care ni-l trimiteți, operatorul de date este Darius Cirjan.
 
 ## Ce păstrează aplicația pe dispozitiv
 
@@ -44,7 +44,7 @@ Dacă permiteți notificările, aplicația poate programa mementouri pentru dumn
 
 ## Confidențialitatea copiilor
 
-Minitopia este făcută pentru copii mici, așa că am construit-o să funcționeze fără să le colecteze informațiile.
+Ottimundo este făcută pentru copii mici, așa că am construit-o să funcționeze fără să le colecteze informațiile.
 
 - **Statele Unite (COPPA).** Aplicația nu cere informații personale copiilor sub 13 ani. Nu ne trimite nicio informație despre copil. Adresa IP vizibilă la descărcarea fișierului de setări servește doar la livrarea fișierului și la securitatea site-ului, nu la contactarea cuiva sau la crearea unui profil.
 - **Uniunea Europeană și Regatul Unit (GDPR și UK GDPR).** Nu avem acces la profilul și progresul copilului și nu cerem unui copil consimțământul pentru nimic. Temeiul legal pentru livrarea fișierului de setări este interesul nostru legitim de a asigura funcționarea aplicației.

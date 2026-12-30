@@ -1,17 +1,17 @@
 # Privacy Policy
 
-Minitopia for iPhone and iPad. Last updated: December 29, 2026.
+Ottimundo for iPhone and iPad. Last updated: December 31, 2026.
 
 ## The short version
 
-- Minitopia does not ask your child or you for an account, an email address, a location, photos, contacts, the camera or the microphone.
+- Ottimundo does not ask your child or you for an account, an email address, a location, photos, contacts, the camera or the microphone.
 - There are no ads, no analytics tools and no tracking in the app. It contains no code from advertising, analytics or social media companies.
 - Your child's profile and progress are stored on your device. We do not receive them and cannot see them.
 - Purchases are handled by Apple. We never see your payment details.
 
 ## Who we are
 
-Minitopia is made by Darius Cirjan ("we"), an independent developer. For any privacy question, write to iosallapps@icloud.com. For the limited personal data described below, such as an email you send us, Darius Cirjan is the data controller.
+Ottimundo is made by Darius Cirjan ("we"), an independent developer. For any privacy question, write to iosallapps@icloud.com. For the limited personal data described below, such as an email you send us, Darius Cirjan is the data controller.
 
 ## What the app stores on your device
 
@@ -44,7 +44,7 @@ If you allow notifications, the app can schedule reminders for you, for example 
 
 ## Children's privacy
 
-Minitopia is made for young children, so we designed it to work without collecting their information.
+Ottimundo is made for young children, so we designed it to work without collecting their information.
 
 - **United States (COPPA).** The app does not ask children under 13 for personal information. It does not send us any information about your child. The IP address seen when the settings file is downloaded serves only to deliver the file and keep the website secure, not to contact or profile anyone.
 - **European Union and United Kingdom (GDPR and UK GDPR).** Your child's profile and progress stay out of our reach, and we do not ask a child for consent to anything. The legal basis for delivering the settings file is our legitimate interest in running the app.

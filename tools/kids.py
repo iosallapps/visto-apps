@@ -17,7 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "tools/kids/legal"
 SECTION = "kids"
-APP = "Minitopia"
+APP = "Ottimundo"
 EMAIL = "iosallapps@icloud.com"
 
 TEXT = {
